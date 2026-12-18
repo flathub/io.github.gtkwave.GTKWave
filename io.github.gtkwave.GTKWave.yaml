@@ -24,8 +24,8 @@ modules:
       - chmod 755 /app/lib/lib*tcl*.so
     sources:
       - type: archive
-        url: https://sourceforge.net/projects/tcl/files/Tcl/8.6.18/tcl8.6.18-src.tar.gz
-        sha256: 14f9af32b1767ff718477a8f974ad03c34341097e6b43f4ce54644ee974e268e
+        url: https://sourceforge.net/projects/tcl/files/Tcl/8.6.19/tcl8.6.19-src.tar.gz
+        sha256: 667c2d3302c90d9d8c7285a3de744ee8ad97e725b959b4049a0f45a1d7a65238
         x-checker-data:
           type: html
           url: https://sourceforge.net/projects/tcl/rss
@@ -40,8 +40,8 @@ modules:
       - /lib/tk*/demos
     sources:
       - type: archive
-        url: https://sourceforge.net/projects/tcl/files/Tcl/8.6.18/tk8.6.18-src.tar.gz
-        sha256: 95cd528a80f5e4bdb557af9b14a7197d6860793a3894e25e7c9fad2ed05d4c3c
+        url: https://sourceforge.net/projects/tcl/files/Tcl/8.6.19/tk8.6.19-src.tar.gz
+        sha256: 819e4b60ff0ff37595673d69848a90377503366728a310ec9c7af0ef4eb7d013
         x-checker-data:
           type: html
           url: https://sourceforge.net/projects/tcl/rss
@@ -63,8 +63,8 @@ modules:
         done
     sources:
       - type: archive
-        url: https://sourceforge.net/projects/gtkwave/files/gtkwave-gtk3-3.3.127/gtkwave-gtk3-3.3.127.tar.gz
-        sha256: f19da2db43b27bbcc669725843451945a68c3a4ce232562e341d6f63b80b55e4
+        url: https://sourceforge.net/projects/gtkwave/files/gtkwave-gtk3-3.3.128/gtkwave-gtk3-3.3.128.tar.gz
+        sha256: 817e197fc1808f8aac3543c2c2f9683cb01368c91192b8eae5af58070ef1d1f8
         x-checker-data:
           type: html
           url: https://sourceforge.net/projects/gtkwave/rss
